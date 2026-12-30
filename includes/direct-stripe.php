@@ -98,7 +98,7 @@ function aip_reii_stripe_offer_v0559( $addon ) {
 	);
 	$selected = isset( $addons[ $addon ] ) ? $addons[ $addon ] : null;
 	return array(
-		'amount'      => 3000 + ( $selected ? $selected['amount'] : 0 ),
+		'amount'      => ( (int) AIP_REII_BASE_PRICE * 100 ) + ( $selected ? $selected['amount'] : 0 ),
 		'addon_label' => $selected ? $selected['label'] : '',
 	);
 }
